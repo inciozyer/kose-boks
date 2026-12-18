@@ -79,7 +79,7 @@ export default function App() {
     <div className="app">
       <header className="topbar">
         <div className="brand">
-          <span className="logo">K</span>
+          <img className="logo" src="./icon.svg" alt="" width="36" height="36" />
           <div>
             <div className="brand-name">Köşe</div>
             <div className="muted tiny">{greeting()}</div>
