@@ -1,0 +1,15 @@
+{
+  "name": "Köşe — Boks Antrenman Koçu",
+  "short_name": "Köşe",
+  "description": "Raunt zamanlayıcısı, antrenman günlüğü, ilerleme grafikleri ve antrenör programları.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#121214",
+  "theme_color": "#121214",
+  "lang": "tr",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
